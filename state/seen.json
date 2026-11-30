@@ -152,9 +152,10 @@
       "7226_0_2026-04-23_19-25-02_En.pdf",
       "7226_0_2026-05-19_18-06-23_En.pdf",
       "7226_0_2026-08-13_18-12-17_En.pdf",
-      "7226_0_2026-11-11_15-25-21_En.pdf"
+      "7226_0_2026-11-11_15-25-21_En.pdf",
+      "7226_0_2026-11-29_16-16-04_En.pdf"
     ],
-    "last_new_on": "2026-11-11",
+    "last_new_on": "2026-11-30",
     "seeded_sources": []
   },
   "4264": {
@@ -790,7 +791,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 48
+    "consecutive_failures": 49
   },
   "BLUEDART": {
     "seeded": true,
@@ -923,7 +924,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 48
+    "consecutive_failures": 49
   },
   "NUCLEUS": {
     "seeded": true,
@@ -1118,7 +1119,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 48
+    "consecutive_failures": 49
   },
   "INDHOTEL": {
     "seeded": true,
@@ -1270,7 +1271,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 48
+    "consecutive_failures": 49
   },
   "INDGN": {
     "seeded": true,
@@ -1302,7 +1303,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 48
+    "consecutive_failures": 49
   },
   "NBOB": {
     "seeded": true,
@@ -1415,7 +1416,7 @@
     "seeded_sources": []
   },
   "_daily_status": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "runs": [
       {
         "time": "12:37",
@@ -1428,35 +1429,11 @@
           "The Indian Hotels Company Limited (INDHOTEL)",
           "Indegene (INDGN)"
         ],
-        "new": []
-      },
-      {
-        "time": "15:37",
-        "ok": 36,
-        "total": 41,
-        "failed": [
-          "Rategain (RATEGAIN)",
-          "BlueDart (BLUEDART)",
-          "Nucleus Software (NUCLEUS)",
-          "The Indian Hotels Company Limited (INDHOTEL)",
-          "Indegene (INDGN)"
-        ],
-        "new": []
-      },
-      {
-        "time": "18:37",
-        "ok": 36,
-        "total": 41,
-        "failed": [
-          "Rategain (RATEGAIN)",
-          "BlueDart (BLUEDART)",
-          "Nucleus Software (NUCLEUS)",
-          "The Indian Hotels Company Limited (INDHOTEL)",
-          "Indegene (INDGN)"
-        ],
-        "new": []
+        "new": [
+          "Entaj IR (2287): Q3 2026 Financial Statements"
+        ]
       }
     ],
-    "sent": true
+    "sent": false
   }
 }
