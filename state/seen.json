@@ -638,8 +638,7 @@
       "2784_0_2026-11-02_22-06-58_En.pdf"
     ],
     "last_new_on": "2026-11-03",
-    "seeded_sources": [],
-    "consecutive_failures": 1
+    "seeded_sources": []
   },
   "QAMC": {
     "seeded": true,
@@ -792,7 +791,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 60
+    "consecutive_failures": 61
   },
   "BLUEDART": {
     "seeded": true,
@@ -925,7 +924,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 60
+    "consecutive_failures": 61
   },
   "NUCLEUS": {
     "seeded": true,
@@ -1120,7 +1119,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 60
+    "consecutive_failures": 61
   },
   "INDHOTEL": {
     "seeded": true,
@@ -1272,7 +1271,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 60
+    "consecutive_failures": 61
   },
   "INDGN": {
     "seeded": true,
@@ -1304,7 +1303,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 60
+    "consecutive_failures": 61
   },
   "NBOB": {
     "seeded": true,
@@ -1417,41 +1416,13 @@
     "seeded_sources": []
   },
   "_daily_status": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "runs": [
       {
         "time": "12:37",
         "ok": 36,
         "total": 41,
         "failed": [
-          "Rategain (RATEGAIN)",
-          "BlueDart (BLUEDART)",
-          "Nucleus Software (NUCLEUS)",
-          "The Indian Hotels Company Limited (INDHOTEL)",
-          "Indegene (INDGN)"
-        ],
-        "new": []
-      },
-      {
-        "time": "15:37",
-        "ok": 35,
-        "total": 41,
-        "failed": [
-          "Spimaco (2070)",
-          "Rategain (RATEGAIN)",
-          "BlueDart (BLUEDART)",
-          "Nucleus Software (NUCLEUS)",
-          "The Indian Hotels Company Limited (INDHOTEL)",
-          "Indegene (INDGN)"
-        ],
-        "new": []
-      },
-      {
-        "time": "18:37",
-        "ok": 35,
-        "total": 41,
-        "failed": [
-          "Elm Co. (7203)",
           "Rategain (RATEGAIN)",
           "BlueDart (BLUEDART)",
           "Nucleus Software (NUCLEUS)",
