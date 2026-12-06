@@ -242,8 +242,7 @@
       "5570_0_2026-11-01_16-38-49_En.pdf"
     ],
     "last_new_on": "2026-11-02",
-    "seeded_sources": [],
-    "consecutive_failures": 1
+    "seeded_sources": []
   },
   "4005": {
     "seeded": true,
@@ -329,8 +328,7 @@
       "643_0_2026-11-12_17-59-49_En.pdf"
     ],
     "last_new_on": "2026-11-15",
-    "seeded_sources": [],
-    "consecutive_failures": 1
+    "seeded_sources": []
   },
   "1183": {
     "seeded": true,
@@ -425,7 +423,8 @@
       "368_0_2026-11-08_13-59-30_En.pdf"
     ],
     "last_new_on": "2026-11-08",
-    "seeded_sources": []
+    "seeded_sources": [],
+    "consecutive_failures": 1
   },
   "2281": {
     "seeded": true,
@@ -527,8 +526,7 @@
       "329_0_2026-10-29_12-25-51_En.pdf"
     ],
     "last_new_on": "2026-10-29",
-    "seeded_sources": [],
-    "consecutive_failures": 1
+    "seeded_sources": []
   },
   "6018": {
     "seeded": true,
@@ -794,7 +792,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 67
+    "consecutive_failures": 68
   },
   "BLUEDART": {
     "seeded": true,
@@ -927,7 +925,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 67
+    "consecutive_failures": 68
   },
   "NUCLEUS": {
     "seeded": true,
@@ -1122,7 +1120,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 67
+    "consecutive_failures": 68
   },
   "INDHOTEL": {
     "seeded": true,
@@ -1274,7 +1272,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 67
+    "consecutive_failures": 68
   },
   "INDGN": {
     "seeded": true,
@@ -1306,7 +1304,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 67
+    "consecutive_failures": 68
   },
   "NBOB": {
     "seeded": true,
@@ -1429,6 +1427,20 @@
           "Modern Mills (2284)",
           "SACO (4008)",
           "Aljazira Bank (1020)",
+          "Rategain (RATEGAIN)",
+          "BlueDart (BLUEDART)",
+          "Nucleus Software (NUCLEUS)",
+          "The Indian Hotels Company Limited (INDHOTEL)",
+          "Indegene (INDGN)"
+        ],
+        "new": []
+      },
+      {
+        "time": "15:37",
+        "ok": 35,
+        "total": 41,
+        "failed": [
+          "Takween (1201)",
           "Rategain (RATEGAIN)",
           "BlueDart (BLUEDART)",
           "Nucleus Software (NUCLEUS)",
