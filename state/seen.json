@@ -193,8 +193,7 @@
       "6426_0_2026-11-04_18-36-33_En.pdf"
     ],
     "last_new_on": "2026-11-05",
-    "seeded_sources": [],
-    "consecutive_failures": 1
+    "seeded_sources": []
   },
   "1202": {
     "seeded": true,
@@ -792,7 +791,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 79
+    "consecutive_failures": 80
   },
   "BLUEDART": {
     "seeded": true,
@@ -925,7 +924,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 79
+    "consecutive_failures": 80
   },
   "NUCLEUS": {
     "seeded": true,
@@ -1120,7 +1119,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 79
+    "consecutive_failures": 80
   },
   "INDHOTEL": {
     "seeded": true,
@@ -1272,7 +1271,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 79
+    "consecutive_failures": 80
   },
   "INDGN": {
     "seeded": true,
@@ -1304,7 +1303,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 79
+    "consecutive_failures": 80
   },
   "NBOB": {
     "seeded": true,
@@ -1317,8 +1316,7 @@
       "16514"
     ],
     "last_new_on": "2026-10-28",
-    "seeded_sources": [],
-    "consecutive_failures": 1
+    "seeded_sources": []
   },
   "OTEL": {
     "seeded": true,
@@ -1331,8 +1329,7 @@
       "16603"
     ],
     "last_new_on": "2026-11-15",
-    "seeded_sources": [],
-    "consecutive_failures": 1
+    "seeded_sources": []
   },
   "JAZEERA": {
     "seeded": true,
@@ -1429,6 +1426,19 @@
           "Fourth Milling Company IR (2286)",
           "National Bank Oman (NBOB)",
           "Oman Telecom - Omantel (OTEL)",
+          "Rategain (RATEGAIN)",
+          "BlueDart (BLUEDART)",
+          "Nucleus Software (NUCLEUS)",
+          "The Indian Hotels Company Limited (INDHOTEL)",
+          "Indegene (INDGN)"
+        ],
+        "new": []
+      },
+      {
+        "time": "15:37",
+        "ok": 36,
+        "total": 41,
+        "failed": [
           "Rategain (RATEGAIN)",
           "BlueDart (BLUEDART)",
           "Nucleus Software (NUCLEUS)",
