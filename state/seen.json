@@ -791,7 +791,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 83
+    "consecutive_failures": 84
   },
   "BLUEDART": {
     "seeded": true,
@@ -924,7 +924,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 83
+    "consecutive_failures": 84
   },
   "NUCLEUS": {
     "seeded": true,
@@ -1119,7 +1119,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 83
+    "consecutive_failures": 84
   },
   "INDHOTEL": {
     "seeded": true,
@@ -1271,7 +1271,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 83
+    "consecutive_failures": 84
   },
   "INDGN": {
     "seeded": true,
@@ -1303,7 +1303,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 83
+    "consecutive_failures": 84
   },
   "NBOB": {
     "seeded": true,
@@ -1433,6 +1433,19 @@
       },
       {
         "time": "15:37",
+        "ok": 36,
+        "total": 41,
+        "failed": [
+          "Rategain (RATEGAIN)",
+          "BlueDart (BLUEDART)",
+          "Nucleus Software (NUCLEUS)",
+          "The Indian Hotels Company Limited (INDHOTEL)",
+          "Indegene (INDGN)"
+        ],
+        "new": []
+      },
+      {
+        "time": "18:37",
         "ok": 36,
         "total": 41,
         "failed": [
