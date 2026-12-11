@@ -791,7 +791,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 81
+    "consecutive_failures": 82
   },
   "BLUEDART": {
     "seeded": true,
@@ -924,7 +924,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 81
+    "consecutive_failures": 82
   },
   "NUCLEUS": {
     "seeded": true,
@@ -1119,7 +1119,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 81
+    "consecutive_failures": 82
   },
   "INDHOTEL": {
     "seeded": true,
@@ -1271,7 +1271,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 81
+    "consecutive_failures": 82
   },
   "INDGN": {
     "seeded": true,
@@ -1303,7 +1303,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 81
+    "consecutive_failures": 82
   },
   "NBOB": {
     "seeded": true,
@@ -1416,39 +1416,10 @@
     "seeded_sources": []
   },
   "_daily_status": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "runs": [
       {
         "time": "12:37",
-        "ok": 33,
-        "total": 41,
-        "failed": [
-          "Fourth Milling Company IR (2286)",
-          "National Bank Oman (NBOB)",
-          "Oman Telecom - Omantel (OTEL)",
-          "Rategain (RATEGAIN)",
-          "BlueDart (BLUEDART)",
-          "Nucleus Software (NUCLEUS)",
-          "The Indian Hotels Company Limited (INDHOTEL)",
-          "Indegene (INDGN)"
-        ],
-        "new": []
-      },
-      {
-        "time": "15:37",
-        "ok": 36,
-        "total": 41,
-        "failed": [
-          "Rategain (RATEGAIN)",
-          "BlueDart (BLUEDART)",
-          "Nucleus Software (NUCLEUS)",
-          "The Indian Hotels Company Limited (INDHOTEL)",
-          "Indegene (INDGN)"
-        ],
-        "new": []
-      },
-      {
-        "time": "18:37",
         "ok": 36,
         "total": 41,
         "failed": [
