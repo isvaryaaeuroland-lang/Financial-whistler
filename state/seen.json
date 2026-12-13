@@ -23,8 +23,7 @@
       "413_0_2026-11-10_06-42-15_En.pdf"
     ],
     "last_new_on": "2026-11-10",
-    "seeded_sources": [],
-    "consecutive_failures": 2
+    "seeded_sources": []
   },
   "4320": {
     "seeded": true,
@@ -500,8 +499,7 @@
       "2964_0_2026-10-29_16-13-12_En.pdf"
     ],
     "last_new_on": "2026-11-01",
-    "seeded_sources": [],
-    "consecutive_failures": 2
+    "seeded_sources": []
   },
   "1020": {
     "seeded": true,
@@ -793,7 +791,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 89
+    "consecutive_failures": 90
   },
   "BLUEDART": {
     "seeded": true,
@@ -926,7 +924,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 89
+    "consecutive_failures": 90
   },
   "NUCLEUS": {
     "seeded": true,
@@ -1121,7 +1119,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 89
+    "consecutive_failures": 90
   },
   "INDHOTEL": {
     "seeded": true,
@@ -1273,7 +1271,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 89
+    "consecutive_failures": 90
   },
   "INDGN": {
     "seeded": true,
@@ -1305,7 +1303,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 89
+    "consecutive_failures": 90
   },
   "NBOB": {
     "seeded": true,
@@ -1453,6 +1451,19 @@
           "Al-Ramz real eatate (4327)",
           "Saudi Aramco Base Oil Co. (2223)",
           "Elm Co. (7203)",
+          "Rategain (RATEGAIN)",
+          "BlueDart (BLUEDART)",
+          "Nucleus Software (NUCLEUS)",
+          "The Indian Hotels Company Limited (INDHOTEL)",
+          "Indegene (INDGN)"
+        ],
+        "new": []
+      },
+      {
+        "time": "18:37",
+        "ok": 36,
+        "total": 41,
+        "failed": [
           "Rategain (RATEGAIN)",
           "BlueDart (BLUEDART)",
           "Nucleus Software (NUCLEUS)",
