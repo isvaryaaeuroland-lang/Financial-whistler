@@ -101,7 +101,8 @@
       "361_0_2026-10-28_15-34-39_En.pdf"
     ],
     "last_new_on": "2026-10-29",
-    "seeded_sources": []
+    "seeded_sources": [],
+    "consecutive_failures": 1
   },
   "2170": {
     "seeded": true,
@@ -791,7 +792,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 92
+    "consecutive_failures": 93
   },
   "BLUEDART": {
     "seeded": true,
@@ -924,7 +925,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 92
+    "consecutive_failures": 93
   },
   "NUCLEUS": {
     "seeded": true,
@@ -1119,7 +1120,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 92
+    "consecutive_failures": 93
   },
   "INDHOTEL": {
     "seeded": true,
@@ -1271,7 +1272,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 92
+    "consecutive_failures": 93
   },
   "INDGN": {
     "seeded": true,
@@ -1303,7 +1304,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 92
+    "consecutive_failures": 93
   },
   "NBOB": {
     "seeded": true,
@@ -1316,7 +1317,8 @@
       "16514"
     ],
     "last_new_on": "2026-10-28",
-    "seeded_sources": []
+    "seeded_sources": [],
+    "consecutive_failures": 1
   },
   "OTEL": {
     "seeded": true,
@@ -1329,7 +1331,8 @@
       "16603"
     ],
     "last_new_on": "2026-11-15",
-    "seeded_sources": []
+    "seeded_sources": [],
+    "consecutive_failures": 1
   },
   "JAZEERA": {
     "seeded": true,
@@ -1436,6 +1439,22 @@
         "ok": 36,
         "total": 41,
         "failed": [
+          "Rategain (RATEGAIN)",
+          "BlueDart (BLUEDART)",
+          "Nucleus Software (NUCLEUS)",
+          "The Indian Hotels Company Limited (INDHOTEL)",
+          "Indegene (INDGN)"
+        ],
+        "new": []
+      },
+      {
+        "time": "18:37",
+        "ok": 33,
+        "total": 41,
+        "failed": [
+          "Alinma Bank (1150)",
+          "National Bank Oman (NBOB)",
+          "Oman Telecom - Omantel (OTEL)",
           "Rategain (RATEGAIN)",
           "BlueDart (BLUEDART)",
           "Nucleus Software (NUCLEUS)",
