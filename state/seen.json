@@ -638,8 +638,7 @@
       "2784_0_2026-11-02_22-06-58_En.pdf"
     ],
     "last_new_on": "2026-11-03",
-    "seeded_sources": [],
-    "consecutive_failures": 1
+    "seeded_sources": []
   },
   "QAMC": {
     "seeded": true,
@@ -792,7 +791,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 104
+    "consecutive_failures": 105
   },
   "BLUEDART": {
     "seeded": true,
@@ -925,7 +924,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 104
+    "consecutive_failures": 105
   },
   "NUCLEUS": {
     "seeded": true,
@@ -1120,7 +1119,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 104
+    "consecutive_failures": 105
   },
   "INDHOTEL": {
     "seeded": true,
@@ -1272,7 +1271,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 104
+    "consecutive_failures": 105
   },
   "INDGN": {
     "seeded": true,
@@ -1304,7 +1303,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 104
+    "consecutive_failures": 105
   },
   "NBOB": {
     "seeded": true,
@@ -1438,6 +1437,19 @@
         "total": 41,
         "failed": [
           "Elm Co. (7203)",
+          "Rategain (RATEGAIN)",
+          "BlueDart (BLUEDART)",
+          "Nucleus Software (NUCLEUS)",
+          "The Indian Hotels Company Limited (INDHOTEL)",
+          "Indegene (INDGN)"
+        ],
+        "new": []
+      },
+      {
+        "time": "18:37",
+        "ok": 36,
+        "total": 41,
+        "failed": [
           "Rategain (RATEGAIN)",
           "BlueDart (BLUEDART)",
           "Nucleus Software (NUCLEUS)",
