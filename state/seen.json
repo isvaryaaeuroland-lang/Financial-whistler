@@ -23,8 +23,7 @@
       "413_0_2026-11-10_06-42-15_En.pdf"
     ],
     "last_new_on": "2026-11-10",
-    "seeded_sources": [],
-    "consecutive_failures": 1
+    "seeded_sources": []
   },
   "4320": {
     "seeded": true,
@@ -174,8 +173,7 @@
       "7606_0_2026-11-11_16-19-45_En.pdf"
     ],
     "last_new_on": "2026-11-12",
-    "seeded_sources": [],
-    "consecutive_failures": 1
+    "seeded_sources": []
   },
   "2286": {
     "seeded": true,
@@ -546,8 +544,7 @@
       "7726_0_2026-11-07_12-49-11_En.pdf"
     ],
     "last_new_on": "2026-11-09",
-    "seeded_sources": [],
-    "consecutive_failures": 1
+    "seeded_sources": []
   },
   "1080": {
     "seeded": true,
@@ -641,8 +638,7 @@
       "2784_0_2026-11-02_22-06-58_En.pdf"
     ],
     "last_new_on": "2026-11-03",
-    "seeded_sources": [],
-    "consecutive_failures": 1
+    "seeded_sources": []
   },
   "QAMC": {
     "seeded": true,
@@ -795,7 +791,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 109
+    "consecutive_failures": 110
   },
   "BLUEDART": {
     "seeded": true,
@@ -928,7 +924,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 109
+    "consecutive_failures": 110
   },
   "NUCLEUS": {
     "seeded": true,
@@ -1123,7 +1119,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 109
+    "consecutive_failures": 110
   },
   "INDHOTEL": {
     "seeded": true,
@@ -1275,7 +1271,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 109
+    "consecutive_failures": 110
   },
   "INDGN": {
     "seeded": true,
@@ -1307,7 +1303,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 109
+    "consecutive_failures": 110
   },
   "NBOB": {
     "seeded": true,
@@ -1431,6 +1427,19 @@
           "Flynas (4264)",
           "Sports club company (6018)",
           "Elm Co. (7203)",
+          "Rategain (RATEGAIN)",
+          "BlueDart (BLUEDART)",
+          "Nucleus Software (NUCLEUS)",
+          "The Indian Hotels Company Limited (INDHOTEL)",
+          "Indegene (INDGN)"
+        ],
+        "new": []
+      },
+      {
+        "time": "15:37",
+        "ok": 36,
+        "total": 41,
+        "failed": [
           "Rategain (RATEGAIN)",
           "BlueDart (BLUEDART)",
           "Nucleus Software (NUCLEUS)",
