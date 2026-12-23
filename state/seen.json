@@ -219,8 +219,7 @@
       "642_0_2026-11-10_23-06-20_En.pdf"
     ],
     "last_new_on": "2026-11-11",
-    "seeded_sources": [],
-    "consecutive_failures": 1
+    "seeded_sources": []
   },
   "2284": {
     "seeded": true,
@@ -500,8 +499,7 @@
       "2964_0_2026-10-29_16-13-12_En.pdf"
     ],
     "last_new_on": "2026-11-01",
-    "seeded_sources": [],
-    "consecutive_failures": 1
+    "seeded_sources": []
   },
   "1020": {
     "seeded": true,
@@ -640,8 +638,7 @@
       "2784_0_2026-11-02_22-06-58_En.pdf"
     ],
     "last_new_on": "2026-11-03",
-    "seeded_sources": [],
-    "consecutive_failures": 1
+    "seeded_sources": []
   },
   "QAMC": {
     "seeded": true,
@@ -794,7 +791,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 119
+    "consecutive_failures": 120
   },
   "BLUEDART": {
     "seeded": true,
@@ -927,7 +924,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 119
+    "consecutive_failures": 120
   },
   "NUCLEUS": {
     "seeded": true,
@@ -1122,7 +1119,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 119
+    "consecutive_failures": 120
   },
   "INDHOTEL": {
     "seeded": true,
@@ -1274,7 +1271,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 119
+    "consecutive_failures": 120
   },
   "INDGN": {
     "seeded": true,
@@ -1306,7 +1303,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 119
+    "consecutive_failures": 120
   },
   "NBOB": {
     "seeded": true,
@@ -1442,6 +1439,19 @@
           "Mepco IR (1202)",
           "Nahdi (4164)",
           "Elm Co. (7203)",
+          "Rategain (RATEGAIN)",
+          "BlueDart (BLUEDART)",
+          "Nucleus Software (NUCLEUS)",
+          "The Indian Hotels Company Limited (INDHOTEL)",
+          "Indegene (INDGN)"
+        ],
+        "new": []
+      },
+      {
+        "time": "18:37",
+        "ok": 36,
+        "total": 41,
+        "failed": [
           "Rategain (RATEGAIN)",
           "BlueDart (BLUEDART)",
           "Nucleus Software (NUCLEUS)",
