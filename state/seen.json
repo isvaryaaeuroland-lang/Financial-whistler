@@ -75,8 +75,7 @@
       "2502_0_2026-11-11_15-08-57_En.pdf"
     ],
     "last_new_on": "2026-11-11",
-    "seeded_sources": [],
-    "consecutive_failures": 1
+    "seeded_sources": []
   },
   "1150": {
     "seeded": true,
@@ -639,8 +638,7 @@
       "2784_0_2026-11-02_22-06-58_En.pdf"
     ],
     "last_new_on": "2026-11-03",
-    "seeded_sources": [],
-    "consecutive_failures": 2
+    "seeded_sources": []
   },
   "QAMC": {
     "seeded": true,
@@ -793,7 +791,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 122
+    "consecutive_failures": 123
   },
   "BLUEDART": {
     "seeded": true,
@@ -926,7 +924,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 122
+    "consecutive_failures": 123
   },
   "NUCLEUS": {
     "seeded": true,
@@ -1121,7 +1119,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 122
+    "consecutive_failures": 123
   },
   "INDHOTEL": {
     "seeded": true,
@@ -1273,7 +1271,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 122
+    "consecutive_failures": 123
   },
   "INDGN": {
     "seeded": true,
@@ -1305,7 +1303,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 122
+    "consecutive_failures": 123
   },
   "NBOB": {
     "seeded": true,
@@ -1427,6 +1425,19 @@
         "failed": [
           "Alinma Bank (1150)",
           "Elm Co. (7203)",
+          "Rategain (RATEGAIN)",
+          "BlueDart (BLUEDART)",
+          "Nucleus Software (NUCLEUS)",
+          "The Indian Hotels Company Limited (INDHOTEL)",
+          "Indegene (INDGN)"
+        ],
+        "new": []
+      },
+      {
+        "time": "18:37",
+        "ok": 36,
+        "total": 41,
+        "failed": [
           "Rategain (RATEGAIN)",
           "BlueDart (BLUEDART)",
           "Nucleus Software (NUCLEUS)",
