@@ -75,7 +75,8 @@
       "2502_0_2026-11-11_15-08-57_En.pdf"
     ],
     "last_new_on": "2026-11-11",
-    "seeded_sources": []
+    "seeded_sources": [],
+    "consecutive_failures": 1
   },
   "1150": {
     "seeded": true,
@@ -101,8 +102,7 @@
       "361_0_2026-10-28_15-34-39_En.pdf"
     ],
     "last_new_on": "2026-10-29",
-    "seeded_sources": [],
-    "consecutive_failures": 1
+    "seeded_sources": []
   },
   "2170": {
     "seeded": true,
@@ -640,7 +640,7 @@
     ],
     "last_new_on": "2026-11-03",
     "seeded_sources": [],
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "QAMC": {
     "seeded": true,
@@ -793,7 +793,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 121
+    "consecutive_failures": 122
   },
   "BLUEDART": {
     "seeded": true,
@@ -926,7 +926,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 121
+    "consecutive_failures": 122
   },
   "NUCLEUS": {
     "seeded": true,
@@ -1121,7 +1121,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 121
+    "consecutive_failures": 122
   },
   "INDHOTEL": {
     "seeded": true,
@@ -1273,7 +1273,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 121
+    "consecutive_failures": 122
   },
   "INDGN": {
     "seeded": true,
@@ -1305,7 +1305,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 121
+    "consecutive_failures": 122
   },
   "NBOB": {
     "seeded": true,
