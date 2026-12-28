@@ -49,7 +49,8 @@
       "683_0_2026-11-04_08-01-27_En.pdf"
     ],
     "last_new_on": "2026-11-04",
-    "seeded_sources": []
+    "seeded_sources": [],
+    "consecutive_failures": 1
   },
   "4071": {
     "seeded": true,
@@ -75,7 +76,8 @@
       "2502_0_2026-11-11_15-08-57_En.pdf"
     ],
     "last_new_on": "2026-11-11",
-    "seeded_sources": []
+    "seeded_sources": [],
+    "consecutive_failures": 1
   },
   "1150": {
     "seeded": true,
@@ -791,7 +793,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 133
+    "consecutive_failures": 134
   },
   "BLUEDART": {
     "seeded": true,
@@ -924,7 +926,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 133
+    "consecutive_failures": 134
   },
   "NUCLEUS": {
     "seeded": true,
@@ -1119,7 +1121,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 133
+    "consecutive_failures": 134
   },
   "INDHOTEL": {
     "seeded": true,
@@ -1271,7 +1273,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 133
+    "consecutive_failures": 134
   },
   "INDGN": {
     "seeded": true,
@@ -1303,7 +1305,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 133
+    "consecutive_failures": 134
   },
   "NBOB": {
     "seeded": true,
@@ -1423,6 +1425,21 @@
         "ok": 36,
         "total": 41,
         "failed": [
+          "Rategain (RATEGAIN)",
+          "BlueDart (BLUEDART)",
+          "Nucleus Software (NUCLEUS)",
+          "The Indian Hotels Company Limited (INDHOTEL)",
+          "Indegene (INDGN)"
+        ],
+        "new": []
+      },
+      {
+        "time": "15:37",
+        "ok": 34,
+        "total": 41,
+        "failed": [
+          "Alandulus (4320)",
+          "Al-Arabia (4071)",
           "Rategain (RATEGAIN)",
           "BlueDart (BLUEDART)",
           "Nucleus Software (NUCLEUS)",
