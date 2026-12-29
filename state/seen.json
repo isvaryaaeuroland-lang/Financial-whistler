@@ -268,8 +268,7 @@
       "436_0_2026-11-03_16-01-39_En.pdf"
     ],
     "last_new_on": "2026-11-04",
-    "seeded_sources": [],
-    "consecutive_failures": 1
+    "seeded_sources": []
   },
   "4193": {
     "seeded": true,
@@ -526,8 +525,7 @@
       "329_0_2026-10-29_12-25-51_En.pdf"
     ],
     "last_new_on": "2026-10-29",
-    "seeded_sources": [],
-    "consecutive_failures": 1
+    "seeded_sources": []
   },
   "6018": {
     "seeded": true,
@@ -793,7 +791,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 137
+    "consecutive_failures": 138
   },
   "BLUEDART": {
     "seeded": true,
@@ -926,7 +924,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 137
+    "consecutive_failures": 138
   },
   "NUCLEUS": {
     "seeded": true,
@@ -1121,7 +1119,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 137
+    "consecutive_failures": 138
   },
   "INDHOTEL": {
     "seeded": true,
@@ -1273,7 +1271,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 137
+    "consecutive_failures": 138
   },
   "INDGN": {
     "seeded": true,
@@ -1305,7 +1303,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 137
+    "consecutive_failures": 138
   },
   "NBOB": {
     "seeded": true,
@@ -1440,6 +1438,19 @@
         "failed": [
           "National Care Medical (4005)",
           "Aljazira Bank (1020)",
+          "Rategain (RATEGAIN)",
+          "BlueDart (BLUEDART)",
+          "Nucleus Software (NUCLEUS)",
+          "The Indian Hotels Company Limited (INDHOTEL)",
+          "Indegene (INDGN)"
+        ],
+        "new": []
+      },
+      {
+        "time": "18:37",
+        "ok": 36,
+        "total": 41,
+        "failed": [
           "Rategain (RATEGAIN)",
           "BlueDart (BLUEDART)",
           "Nucleus Software (NUCLEUS)",
