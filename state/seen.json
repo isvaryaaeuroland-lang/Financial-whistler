@@ -791,7 +791,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 142
+    "consecutive_failures": 143
   },
   "BLUEDART": {
     "seeded": true,
@@ -924,7 +924,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 142
+    "consecutive_failures": 143
   },
   "NUCLEUS": {
     "seeded": true,
@@ -1119,7 +1119,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 142
+    "consecutive_failures": 143
   },
   "INDHOTEL": {
     "seeded": true,
@@ -1271,7 +1271,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 142
+    "consecutive_failures": 143
   },
   "INDGN": {
     "seeded": true,
@@ -1303,7 +1303,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 142
+    "consecutive_failures": 143
   },
   "NBOB": {
     "seeded": true,
@@ -1317,7 +1317,7 @@
     ],
     "last_new_on": "2026-10-28",
     "seeded_sources": [],
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "OTEL": {
     "seeded": true,
@@ -1331,7 +1331,7 @@
     ],
     "last_new_on": "2026-11-15",
     "seeded_sources": [],
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "JAZEERA": {
     "seeded": true,
