@@ -791,7 +791,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 141
+    "consecutive_failures": 142
   },
   "BLUEDART": {
     "seeded": true,
@@ -924,7 +924,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 141
+    "consecutive_failures": 142
   },
   "NUCLEUS": {
     "seeded": true,
@@ -1119,7 +1119,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 141
+    "consecutive_failures": 142
   },
   "INDHOTEL": {
     "seeded": true,
@@ -1271,7 +1271,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 141
+    "consecutive_failures": 142
   },
   "INDGN": {
     "seeded": true,
@@ -1303,7 +1303,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 141
+    "consecutive_failures": 142
   },
   "NBOB": {
     "seeded": true,
@@ -1316,7 +1316,8 @@
       "16514"
     ],
     "last_new_on": "2026-10-28",
-    "seeded_sources": []
+    "seeded_sources": [],
+    "consecutive_failures": 1
   },
   "OTEL": {
     "seeded": true,
@@ -1329,7 +1330,8 @@
       "16603"
     ],
     "last_new_on": "2026-11-15",
-    "seeded_sources": []
+    "seeded_sources": [],
+    "consecutive_failures": 1
   },
   "JAZEERA": {
     "seeded": true,
@@ -1416,41 +1418,15 @@
     "seeded_sources": []
   },
   "_daily_status": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "runs": [
       {
         "time": "12:37",
-        "ok": 36,
-        "total": 41,
-        "failed": [
-          "Rategain (RATEGAIN)",
-          "BlueDart (BLUEDART)",
-          "Nucleus Software (NUCLEUS)",
-          "The Indian Hotels Company Limited (INDHOTEL)",
-          "Indegene (INDGN)"
-        ],
-        "new": []
-      },
-      {
-        "time": "15:37",
         "ok": 34,
         "total": 41,
         "failed": [
-          "Aljazira Bank (1020)",
-          "Arab national bank (1080)",
-          "Rategain (RATEGAIN)",
-          "BlueDart (BLUEDART)",
-          "Nucleus Software (NUCLEUS)",
-          "The Indian Hotels Company Limited (INDHOTEL)",
-          "Indegene (INDGN)"
-        ],
-        "new": []
-      },
-      {
-        "time": "18:37",
-        "ok": 36,
-        "total": 41,
-        "failed": [
+          "National Bank Oman (NBOB)",
+          "Oman Telecom - Omantel (OTEL)",
           "Rategain (RATEGAIN)",
           "BlueDart (BLUEDART)",
           "Nucleus Software (NUCLEUS)",
