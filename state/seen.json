@@ -397,8 +397,7 @@
       "387_0_2026-11-05_09-56-07_En.pdf"
     ],
     "last_new_on": "2026-11-05",
-    "seeded_sources": [],
-    "consecutive_failures": 1
+    "seeded_sources": []
   },
   "1201": {
     "seeded": true,
@@ -545,8 +544,7 @@
       "7726_0_2026-11-07_12-49-11_En.pdf"
     ],
     "last_new_on": "2026-11-09",
-    "seeded_sources": [],
-    "consecutive_failures": 1
+    "seeded_sources": []
   },
   "1080": {
     "seeded": true,
@@ -793,7 +791,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 146
+    "consecutive_failures": 147
   },
   "BLUEDART": {
     "seeded": true,
@@ -926,7 +924,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 146
+    "consecutive_failures": 147
   },
   "NUCLEUS": {
     "seeded": true,
@@ -1121,7 +1119,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 146
+    "consecutive_failures": 147
   },
   "INDHOTEL": {
     "seeded": true,
@@ -1273,7 +1271,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 146
+    "consecutive_failures": 147
   },
   "INDGN": {
     "seeded": true,
@@ -1305,7 +1303,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 146
+    "consecutive_failures": 147
   },
   "NBOB": {
     "seeded": true,
@@ -1440,6 +1438,19 @@
         "failed": [
           "Spimaco (2070)",
           "Sports club company (6018)",
+          "Rategain (RATEGAIN)",
+          "BlueDart (BLUEDART)",
+          "Nucleus Software (NUCLEUS)",
+          "The Indian Hotels Company Limited (INDHOTEL)",
+          "Indegene (INDGN)"
+        ],
+        "new": []
+      },
+      {
+        "time": "18:37",
+        "ok": 36,
+        "total": 41,
+        "failed": [
           "Rategain (RATEGAIN)",
           "BlueDart (BLUEDART)",
           "Nucleus Software (NUCLEUS)",
