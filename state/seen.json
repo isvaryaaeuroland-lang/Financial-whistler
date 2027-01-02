@@ -219,7 +219,8 @@
       "642_0_2026-11-10_23-06-20_En.pdf"
     ],
     "last_new_on": "2026-11-11",
-    "seeded_sources": []
+    "seeded_sources": [],
+    "consecutive_failures": 1
   },
   "2284": {
     "seeded": true,
@@ -570,7 +571,8 @@
       "344_0_2026-10-26_16-31-34_En.pdf"
     ],
     "last_new_on": "2026-10-27",
-    "seeded_sources": []
+    "seeded_sources": [],
+    "consecutive_failures": 1
   },
   "4327": {
     "seeded": true,
@@ -586,8 +588,7 @@
       "8347_0_2026-11-08_18-25-39_En.pdf"
     ],
     "last_new_on": "2026-11-09",
-    "seeded_sources": [],
-    "consecutive_failures": 1
+    "seeded_sources": []
   },
   "2223": {
     "seeded": true,
@@ -792,7 +793,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 148
+    "consecutive_failures": 149
   },
   "BLUEDART": {
     "seeded": true,
@@ -925,7 +926,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 148
+    "consecutive_failures": 149
   },
   "NUCLEUS": {
     "seeded": true,
@@ -1120,7 +1121,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 148
+    "consecutive_failures": 149
   },
   "INDHOTEL": {
     "seeded": true,
@@ -1272,7 +1273,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 148
+    "consecutive_failures": 149
   },
   "INDGN": {
     "seeded": true,
@@ -1304,7 +1305,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 148
+    "consecutive_failures": 149
   },
   "NBOB": {
     "seeded": true,
@@ -1425,6 +1426,21 @@
         "total": 41,
         "failed": [
           "Al-Ramz real eatate (4327)",
+          "Rategain (RATEGAIN)",
+          "BlueDart (BLUEDART)",
+          "Nucleus Software (NUCLEUS)",
+          "The Indian Hotels Company Limited (INDHOTEL)",
+          "Indegene (INDGN)"
+        ],
+        "new": []
+      },
+      {
+        "time": "15:37",
+        "ok": 34,
+        "total": 41,
+        "failed": [
+          "Mepco IR (1202)",
+          "Arab national bank (1080)",
           "Rategain (RATEGAIN)",
           "BlueDart (BLUEDART)",
           "Nucleus Software (NUCLEUS)",
