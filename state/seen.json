@@ -586,7 +586,8 @@
       "8347_0_2026-11-08_18-25-39_En.pdf"
     ],
     "last_new_on": "2026-11-09",
-    "seeded_sources": []
+    "seeded_sources": [],
+    "consecutive_failures": 1
   },
   "2223": {
     "seeded": true,
@@ -791,7 +792,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 147
+    "consecutive_failures": 148
   },
   "BLUEDART": {
     "seeded": true,
@@ -924,7 +925,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 147
+    "consecutive_failures": 148
   },
   "NUCLEUS": {
     "seeded": true,
@@ -1119,7 +1120,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 147
+    "consecutive_failures": 148
   },
   "INDHOTEL": {
     "seeded": true,
@@ -1271,7 +1272,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 147
+    "consecutive_failures": 148
   },
   "INDGN": {
     "seeded": true,
@@ -1303,7 +1304,7 @@
     "seeded_sources": [
       "integrated"
     ],
-    "consecutive_failures": 147
+    "consecutive_failures": 148
   },
   "NBOB": {
     "seeded": true,
@@ -1416,41 +1417,14 @@
     "seeded_sources": []
   },
   "_daily_status": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "runs": [
       {
         "time": "12:37",
-        "ok": 36,
+        "ok": 35,
         "total": 41,
         "failed": [
-          "Rategain (RATEGAIN)",
-          "BlueDart (BLUEDART)",
-          "Nucleus Software (NUCLEUS)",
-          "The Indian Hotels Company Limited (INDHOTEL)",
-          "Indegene (INDGN)"
-        ],
-        "new": []
-      },
-      {
-        "time": "15:37",
-        "ok": 34,
-        "total": 41,
-        "failed": [
-          "Spimaco (2070)",
-          "Sports club company (6018)",
-          "Rategain (RATEGAIN)",
-          "BlueDart (BLUEDART)",
-          "Nucleus Software (NUCLEUS)",
-          "The Indian Hotels Company Limited (INDHOTEL)",
-          "Indegene (INDGN)"
-        ],
-        "new": []
-      },
-      {
-        "time": "18:37",
-        "ok": 36,
-        "total": 41,
-        "failed": [
+          "Al-Ramz real eatate (4327)",
           "Rategain (RATEGAIN)",
           "BlueDart (BLUEDART)",
           "Nucleus Software (NUCLEUS)",
